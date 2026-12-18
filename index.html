@@ -246,8 +246,10 @@ footer img{height:34px;width:auto;margin-bottom:10px}
    <h2>Recibí nuestras novedades</h2>
    <p>Trabajos nuevos, cambios en catastro de Santa Fe y consejos antes de comprar, heredar o dividir un inmueble. Un correo al mes.</p>
   </div>
-  <form id="nf" novalidate>
-   <input id="nmail" type="email" placeholder="tu@correo.com" aria-label="Tu correo">
+  <form id="nf" name="novedades" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+   <input type="hidden" name="form-name" value="novedades">
+   <p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+   <input id="nmail" name="correo" type="email" placeholder="tu@correo.com" aria-label="Tu correo">
    <button class="btn c" type="submit">Suscribirme</button>
    <div class="ok" id="nok" role="status"></div>
   </form>
@@ -261,7 +263,6 @@ footer img{height:34px;width:auto;margin-bottom:10px}
    <a class="btn b" href="https://www.instagram.com/geoide.agrimensura/">Seguir @geoide.agrimensura</a>
   </div>
   <div class="igg" id="igg"></div>
-  <p class="ph" style="margin-top:10px">Vista previa con fotos de trabajos. En la web final se conecta el feed real de Instagram.</p>
  </div>
 </section>
 
@@ -285,18 +286,20 @@ footer img{height:34px;width:auto;margin-bottom:10px}
     <li><small>Profesionales</small>Ing. Agrim. Wilfredo Pozzi (mat. 1-0193-1) e Ing. Agrim. Facundo N. Esprú (mat. 1-0365-9)</li>
    </ul>
   </div>
-  <form id="cf" novalidate>
+  <form id="cf" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+   <input type="hidden" name="form-name" value="contacto">
+   <p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
    <div class="row">
-    <label>Nombre<input id="cn" autocomplete="name"></label>
-    <label>Teléfono o WhatsApp<input id="ct" type="tel" autocomplete="tel"></label>
+    <label>Nombre<input id="cn" name="nombre" autocomplete="name"></label>
+    <label>Teléfono o WhatsApp<input id="ct" name="telefono" type="tel" autocomplete="tel"></label>
    </div>
    <div class="row">
-    <label>Correo<input id="ce" type="email" autocomplete="email"></label>
-    <label>Servicio<select id="cs"></select></label>
+    <label>Correo<input id="ce" name="correo" type="email" autocomplete="email"></label>
+    <label>Servicio<select id="cs" name="servicio"></select></label>
    </div>
-   <label>Localidad del inmueble u obra<input id="cl" placeholder="Ej.: San Justo, Santa Fe"></label>
-   <label>Contanos brevemente qué necesitás<textarea id="cm"></textarea></label>
-   <label class="chk"><input type="checkbox" id="cnews" checked> Quiero recibir novedades de Geoide por correo</label>
+   <label>Localidad del inmueble u obra<input id="cl" name="localidad" placeholder="Ej.: San Justo, Santa Fe"></label>
+   <label>Contanos brevemente qué necesitás<textarea id="cm" name="mensaje"></textarea></label>
+   <label class="chk"><input type="checkbox" id="cnews" name="novedades" value="Sí" checked> Quiero recibir novedades de Geoide por correo</label>
    <button class="btn b" type="submit">Enviar consulta</button>
    <div class="ok" id="cok" role="status"></div>
   </form>
@@ -408,17 +411,24 @@ $('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p>
 
 const show=(el,html)=>{el.innerHTML=html;el.classList.add('on')};
 const valid=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+const enviar=f=>fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>{if(!r.ok)throw r});
+const wa='<a href="https://wa.me/5493498619132">escribinos por WhatsApp</a>';
 $('nf').addEventListener('submit',e=>{
- e.preventDefault();const m=$('nmail').value.trim();
+ e.preventDefault();const f=e.target,m=$('nmail').value.trim();
  if(!valid(m)){show($('nok'),'Revisá el correo, parece incompleto.');return}
- show($('nok'),'Gracias, '+esc(m)+'. Versión de muestra: en la web publicada este alta se guarda en la lista de correo.');
+ const b=f.querySelector('button');b.disabled=true;
+ enviar(f).then(()=>{show($('nok'),'Gracias, '+esc(m)+'. Ya quedaste anotado para recibir nuestras novedades.');f.reset()})
+ .catch(()=>show($('nok'),'No pudimos registrar el correo. Probá de nuevo en unos minutos o '+wa+'.'))
+ .finally(()=>b.disabled=false);
 });
 $('cf').addEventListener('submit',e=>{
- e.preventDefault();
+ e.preventDefault();const f=e.target;
  const g=id=>$(id).value.trim();
  if(!g('cn')||(!g('ct')&&!g('ce'))){show($('cok'),'Dejanos tu nombre y al menos un teléfono o correo.');return}
- const txt=`Hola Geoide, soy ${g('cn')}. Consulta por: ${g('cs')}${g('cl')?' en '+g('cl'):''}. ${g('cm')} ${g('ct')?'Tel: '+g('ct'):''} ${g('ce')?'Correo: '+g('ce'):''}`.trim();
- show($('cok'),`Listo, ${esc(g('cn'))}. Para enviarla ahora, <a href="https://wa.me/5493498619132?text=${encodeURIComponent(txt)}">abrí la consulta en WhatsApp</a>. Versión de muestra: en la web publicada el formulario llega directo al correo.`);
+ const n=esc(g('cn')),b=f.querySelector('button[type=submit]');b.disabled=true;
+ enviar(f).then(()=>{show($('cok'),`¡Gracias, ${n}! Recibimos tu consulta y te respondemos a la brevedad. Si es urgente, ${wa}.`);f.reset()})
+ .catch(()=>show($('cok'),`No pudimos enviar la consulta. Probá de nuevo o ${wa}.`))
+ .finally(()=>b.disabled=false);
 });
 }
 </script>
