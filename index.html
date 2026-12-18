@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geoide Agrimensura</title>
+<meta name="claude:search" content="Sitio web de un estudio de agrimensura y fotogrametría con drone: mensuras, urbanizaciones, topografía, ortofotos, tasaciones y equidad tributaria. Muestra fotos reales de trabajos, noticias de proyectos, cifras de trayectoria, equipamiento, formulario de contacto, suscripción a novedades, Instagram y botón de WhatsApp. Estilo crema y azul con la marca de la empresa.">
+<meta name="description" content="Geoide, la evolución de PyP Agrimensura: más de 13 años en mensuras, urbanizaciones, topografía, fotogrametría con drone Wingtra y tasaciones. Base en San Justo, Santa Fe, trabajos en todo el país.">
+<meta name="keywords" content="agrimensor San Justo, agrimensura Santa Fe, mensura, loteo, urbanización, topografía, curvas de nivel, fotogrametría con drones Argentina, ortofoto, relevamientos topográficos de gran escala, tasaciones rurales, catastro municipal, regularización dominial">
+<meta property="og:title" content="Geoide Agrimensura | Mensuras, topografía y fotogrametría con drone">
+<meta property="og:description" content="Más de 1.300 mensuras registradas y relevamientos de miles de hectáreas con drone. San Justo, Santa Fe, para todo el país.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:image" content="img/barrio-ortofoto.webp">
+<link rel="icon" href="img/logo-azul.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Geoide Agrimensura","alternateName":"PyP Agrimensura","description":"Mensuras, urbanizaciones, topografía, fotogrametría con drone, SIG, tasaciones y valuación para equidad tributaria.","address":{"@type":"PostalAddress","streetAddress":"Belgrano 2271","addressLocality":"San Justo","addressRegion":"Santa Fe","postalCode":"3040","addressCountry":"AR"},"telephone":"+5493498619132","email":"geoideagrimensura@gmail.com","areaServed":"AR","employee":[{"@type":"Person","name":"Wilfredo Pozzi","jobTitle":"Ingeniero Agrimensor"},{"@type":"Person","name":"Facundo N. Esprú","jobTitle":"Ingeniero Agrimensor"}],"sameAs":["https://www.instagram.com/geoide.agrimensura/"],"openingHours":["Mo-Fr 08:00-12:00","Mo-Fr 16:00-19:00"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f9f4ed,#16130f);--card:light-dark(#ffffff,#221d18);--ink:light-dark(#2e221d,#f3ece2);--soft:light-dark(#6b5d54,#bcae9f);
+--blue:#4a8ec6;--deep:light-dark(#1d3f60,#132b42);--line:light-dark(#e3dbcf,#3a3129);--cream:#f9f4ed}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn.b{background:var(--blue);color:#fff}.btn.c{background:var(--cream);color:#2e221d}.btn.g{border-color:currentColor;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ph{font-size:13px;color:var(--soft);font-style:italic}
+.blue{background:var(--blue);color:#fff}.deep{background:var(--deep);color:#f3ece2}
+.blue .lead,.deep .lead{color:#e6eef6}
+
+header{position:sticky;top:0;z-index:20;background:var(--blue);color:#fff;padding-inline:max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:20px;min-height:66px}
+header .logo img{height:30px;width:auto}
+nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:15px;font-weight:500}
+nav a{text-decoration:none;padding:6px 0;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+@media(max-width:820px){nav{display:none}header .btn{margin-left:auto}}
+
+.hero{padding-top:0;padding-bottom:0;position:relative}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,4vw,56px)}
+.hero .tl{font-weight:700;color:var(--blue);margin-bottom:12px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.shot{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(46,34,29,.18)}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.shot figcaption,.cap{position:absolute;left:12px;bottom:12px;background:rgba(29,63,96,.88);color:#fff;font-size:13.5px;padding:6px 12px;border-radius:8px;max-width:calc(100% - 24px)}
+.inset{position:absolute;right:-6px;top:-6px;width:42%;border:5px solid var(--bg);border-radius:14px;overflow:hidden;transform:translate(0,0)}
+.inset img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.heroimg{position:relative;padding:14px 14px 0 0}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.curvas{height:40px;background:url(img/curvas.png) center/auto 100% repeat-x;opacity:.8}
+
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:26px}
+.figs b{display:block;font-size:clamp(36px,4.4vw,52px);line-height:1}
+.figs span{font-size:15.5px;color:#e6eef6}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:30px}
+.svc{background:var(--card);border-radius:14px;padding:24px;border:1px solid var(--line)}
+.svc svg{width:42px;height:42px;margin-bottom:12px;color:var(--blue)}
+.svc p{font-size:15.5px;color:var(--soft);margin:0}
+
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:30px}
+.art{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.art.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+@media(max-width:760px){.art.big{grid-template-columns:minmax(0,1fr)}}
+.art .pic{position:relative}
+.art .pic img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}
+.art .pic.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.art .noimg{aspect-ratio:16/10;background:var(--blue) url(img/curvas.png) center bottom/auto 40% repeat-x;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;font-weight:800}
+.art .noimg b{font-size:48px;line-height:1}.art .noimg span{font-weight:500}
+.art .tx{padding:22px;display:flex;flex-direction:column;gap:6px}
+.meta{font-size:14px;color:var(--soft);display:flex;gap:6px 14px;flex-wrap:wrap}
+.tag{display:inline-block;background:color-mix(in srgb,var(--blue) 16%,transparent);color:var(--blue);font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px}
+.big .tx{padding:clamp(22px,3vw,36px);justify-content:center}
+.big h3{font-size:clamp(24px,2.6vw,32px)}
+.kfig{font-size:30px;font-weight:800;color:var(--blue);line-height:1.1}
+
+.works{margin-top:30px;border-top:1px solid #ffffff44}
+.works div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #ffffff33;align-items:baseline}
+.works b{font-size:22px}
+@media(max-width:520px){.works div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:30px}
+.prods figure{margin:0;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.prods img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff}
+.prods figcaption{padding:14px 16px;font-size:15px}
+.prods figcaption b{display:block;font-size:17px}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:11px 0;border-bottom:1px solid var(--line)}
+
+.sub{display:flex;gap:24px 48px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.sub h2{margin:0 0 6px}.sub p{margin:0}
+.sub form{display:flex;gap:10px;flex-wrap:wrap;flex:1 1 360px;max-width:520px;background:none;padding:0}
+.sub input{flex:1 1 220px;border-color:#fff;background:#fff;color:#2e221d}
+
+.igg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,170px),1fr));gap:10px;margin-top:24px}
+.igg a{aspect-ratio:1;border-radius:10px;overflow:hidden;display:block}
+.igg img{width:100%;height:100%;object-fit:cover}
+
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px}
+details p{margin:10px 0 0;color:var(--soft)}
+
+.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+.info{list-style:none;padding:0;margin:20px 0}
+.info li{padding:12px 0;border-bottom:1px solid var(--line)}
+.info small{display:block;color:var(--soft);font-size:13px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;min-height:46px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{width:22px;min-height:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--blue)}
+.ok{display:none;background:var(--deep);color:#fff;border-radius:10px;padding:14px;flex-basis:100%}
+.ok.on{display:block}.ok a{color:#fff;font-weight:700}
+
+footer{font-size:15px}
+footer .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}
+footer b{color:#fff;display:block;margin-bottom:6px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+footer img{height:34px;width:auto;margin-bottom:10px}
+
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.wa svg{width:32px;height:32px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="in">
+  <a class="logo" href="#inicio" aria-label="Geoide, inicio"><img src="img/marca-blanco.png" alt="Geoide"></a>
+  <nav aria-label="Principal">
+   <a href="#servicios">Servicios</a><a href="#noticias">Trabajos</a><a href="#drone">Drone</a><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn c" href="#contacto">Pedir presupuesto</a>
+ </div>
+</header>
+
+<main>
+<section class="band hero" id="inicio">
+ <div class="in">
+  <div>
+   <div class="tl">La evolución de PyP Agrimensura</div>
+   <h1>Medimos el territorio, del lote a miles de hectáreas</h1>
+   <p class="lead">Mensuras, urbanizaciones, topografía, fotogrametría con drone y tasaciones. Desde San Justo, Santa Fe, para clientes privados y organismos públicos de todo el país.</p>
+   <div class="cta">
+    <a class="btn b" href="#contacto">Contanos tu proyecto</a>
+    <a class="btn g" href="#noticias">Ver trabajos realizados</a>
+   </div>
+  </div>
+  <div class="heroimg">
+   <figure class="shot" style="margin:0">
+    <img src="img/barrio-ortofoto.webp" alt="Ortofoto de manzanas de San Justo tomada con drone Wingtra">
+    <figcaption>San Justo: ortofoto con Wingtra de 4 cm de píxel y digitalización de mejoras</figcaption>
+   </figure>
+   <div class="inset"><img src="img/mejoras-digitalizadas.webp" alt="Las mismas manzanas de San Justo con las construcciones digitalizadas, en rojo las mejoras no declaradas"></div>
+  </div>
+ </div>
+ <div class="curvas" aria-hidden="true"></div>
+</section>
+
+<section class="band blue" aria-label="Trayectoria en cifras">
+ <div class="in figs">
+  <div><b>+13 años</b><span>de trayectoria en agrimensura</span></div>
+  <div><b>+1.300</b><span>mensuras registradas</span></div>
+  <div><b>+1.500 lotes</b><span>en urbanizaciones de Santa Fe</span></div>
+  <div><b>+13.900 ha</b><span>relevadas con drone</span></div>
+ </div>
+</section>
+
+<section class="band" id="servicios">
+ <div class="in">
+  <h2>Servicios</h2>
+  <p class="lead">Documentación técnica y trámites completos, con un ingeniero agrimensor a cargo de principio a fin.</p>
+  <div class="grid" id="svcs"></div>
+ </div>
+</section>
+
+<section class="band" id="noticias" style="padding-top:0">
+ <div class="in">
+  <h2>Noticias de nuestros trabajos</h2>
+  <p class="lead">Proyectos concretos, con lo que relevamos y lo que entregamos.</p>
+  <div class="news" id="news"></div>
+ </div>
+</section>
+
+<section class="band deep" id="trayectoria">
+ <div class="in">
+  <h2>Algunos de nuestros trabajos</h2>
+  <p class="lead">Obras hídricas, viales, ferroviarias, catastrales y de regularización en Santa Fe, Chaco, Buenos Aires y Santiago del Estero.</p>
+  <div class="works" id="works"></div>
+ </div>
+</section>
+
+<section class="band" id="drone">
+ <div class="in">
+  <h2>Fotogrametría con drone: qué te entregamos</h2>
+  <p class="lead">Volamos con Wingtra One Gen II y Phantom 4 Pro y procesamos grandes volúmenes de datos en nuestra oficina. La distancia no es un límite: relevamos en cualquier punto del país.</p>
+  <div class="prods" id="prods"></div>
+ </div>
+</section>
+
+<section class="band" id="nosotros" style="padding-top:0">
+ <div class="in two">
+  <div>
+   <h2>Nosotros</h2>
+   <p>Somos un estudio con más de 13 años en la agrimensura, en constante crecimiento. En 2026 PyP Agrimensura se transforma en Geoide, para fortalecer nuestras bases en sistemas de información geográfica y en vuelos fotogramétricos de alta calidad.</p>
+   <p>Acompañamos a municipios y comunas en la gestión del territorio, y tenemos más de 14 años de experiencia en tasaciones rurales y urbanas.</p>
+   <h3 style="margin-top:22px">Equipo y matrículas</h3>
+   <ul class="list">
+    <li>Ing. Agrimensor Wilfredo Pozzi, Santa Fe. ICOPA 1-0193-1</li>
+    <li>Ing. Agrimensor Facundo N. Esprú, Santa Fe. ICOPA 1-0365-9</li>
+    <li>Registro Oficial de Expertos y Peritos en Materia Ambiental, Santa Fe. Mat. N° 0143</li>
+    <li>Ingeniero Agrimensor, Chaco. Matrícula N° 443</li>
+    <li>Piloto de drone certificado por ANAC</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Equipamiento</h3>
+   <ul class="list" id="equipo"></ul>
+   <h3 style="margin-top:22px">Cómo trabajamos</h3>
+   <ul class="list" id="steps"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band blue" id="novedades">
+ <div class="in sub">
+  <div>
+   <h2>Recibí nuestras novedades</h2>
+   <p>Trabajos nuevos, cambios en catastro de Santa Fe y consejos antes de comprar, heredar o dividir un inmueble. Un correo al mes.</p>
+  </div>
+  <form id="nf" novalidate>
+   <input id="nmail" type="email" placeholder="tu@correo.com" aria-label="Tu correo">
+   <button class="btn c" type="submit">Suscribirme</button>
+   <div class="ok" id="nok" role="status"></div>
+  </form>
+ </div>
+</section>
+
+<section class="band" id="instagram">
+ <div class="in">
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap">
+   <div><h2>Seguinos en Instagram</h2><p class="lead" style="margin:0">Vuelos, ortofotos y trabajo de campo.</p></div>
+   <a class="btn b" href="https://www.instagram.com/geoide.agrimensura/">Seguir @geoide.agrimensura</a>
+  </div>
+  <div class="igg" id="igg"></div>
+  <p class="ph" style="margin-top:10px">Vista previa con fotos de trabajos. En la web final se conecta el feed real de Instagram.</p>
+ </div>
+</section>
+
+<section class="band" id="preguntas" style="padding-top:0">
+ <div class="in" style="max-width:860px">
+  <h2>Preguntas frecuentes</h2>
+  <div id="faq"></div>
+ </div>
+</section>
+
+<section class="band contact" id="contacto" style="background:var(--card)">
+ <div class="in">
+  <div>
+   <h2>Contanos tu proyecto</h2>
+   <p class="lead">Te respondemos con los pasos a seguir y un presupuesto estimado.</p>
+   <ul class="info">
+    <li><small>WhatsApp</small><a href="https://wa.me/5493498619132">+54 9 3498 61-9132</a></li>
+    <li><small>Correo</small><a href="mailto:geoideagrimensura@gmail.com">geoideagrimensura@gmail.com</a></li>
+    <li><small>Oficina</small>Belgrano 2271, San Justo, Santa Fe (3040)</li>
+    <li><small>Horario</small>Lunes a viernes de 8 a 12 y de 16 a 19</li>
+    <li><small>Profesionales</small>Ing. Agrim. Wilfredo Pozzi (mat. 1-0193-1) e Ing. Agrim. Facundo N. Esprú (mat. 1-0365-9)</li>
+   </ul>
+  </div>
+  <form id="cf" novalidate>
+   <div class="row">
+    <label>Nombre<input id="cn" autocomplete="name"></label>
+    <label>Teléfono o WhatsApp<input id="ct" type="tel" autocomplete="tel"></label>
+   </div>
+   <div class="row">
+    <label>Correo<input id="ce" type="email" autocomplete="email"></label>
+    <label>Servicio<select id="cs"></select></label>
+   </div>
+   <label>Localidad del inmueble u obra<input id="cl" placeholder="Ej.: San Justo, Santa Fe"></label>
+   <label>Contanos brevemente qué necesitás<textarea id="cm"></textarea></label>
+   <label class="chk"><input type="checkbox" id="cnews" checked> Quiero recibir novedades de Geoide por correo</label>
+   <button class="btn b" type="submit">Enviar consulta</button>
+   <div class="ok" id="cok" role="status"></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="band deep">
+ <div class="in">
+  <div><img src="img/marca-blanco.png" alt="Geoide"><br>La evolución de PyP Agrimensura. Mensuras, topografía, fotogrametría y tasaciones.</div>
+  <div><b>Contacto</b>Belgrano 2271, San Justo, Santa Fe<br>+54 9 3498 61-9132<br>geoideagrimensura@gmail.com</div>
+  <div><b>Seguinos</b><a href="https://www.instagram.com/geoide.agrimensura/">Instagram</a><br><a href="https://wa.me/5493498619132">WhatsApp</a></div>
+  <div><b>Secciones</b><a href="#servicios">Servicios</a><br><a href="#noticias">Trabajos</a><br><a href="#drone">Fotogrametría</a><br><a href="#contacto">Contacto</a></div>
+ </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5493498619132?text=Hola%20Geoide%2C%20quiero%20hacer%20una%20consulta" aria-label="Escribinos por WhatsApp">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.700 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.900 1.2 3.100c.2.2 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.6-.1 1.900-.8 2.100-1.500.3-.7.3-1.300.2-1.500l-.6-.3z"/></svg>
+</a>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const $=id=>document.getElementById(id);
+const ic={
+ mensura:'<path d="M6 38 L14 8 L38 6 L40 36Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="5 4"/><g fill="currentColor"><circle cx="14" cy="8" r="3.5"/><circle cx="38" cy="6" r="3.5"/><circle cx="40" cy="36" r="3.5"/><circle cx="6" cy="38" r="3.5"/></g>',
+ loteo:'<rect x="5" y="5" width="34" height="34" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M5 22 H39 M16 5 V39 M28 5 V39" stroke="currentColor" stroke-width="2"/><rect x="17" y="23" width="10" height="15" fill="currentColor"/>',
+ topo:'<path d="M3 30 C12 22 20 34 41 24 M3 22 C12 14 22 26 41 16 M3 38 C14 30 22 40 41 32" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="30" cy="9" r="4" fill="currentColor"/>',
+ dron:'<path d="M4 20 C14 16 30 16 40 20 L38 24 C28 21 16 21 6 24Z" fill="currentColor"/><rect x="18" y="15" width="8" height="9" rx="3" fill="currentColor"/><path d="M12 30 L22 39 L32 30" fill="none" stroke="currentColor" stroke-width="2.4"/>',
+ tasa:'<path d="M8 22 L22 9 L36 22 V38 H8Z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="22" cy="28" r="6" fill="currentColor"/>',
+ catastro:'<rect x="6" y="6" width="32" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 14 H32 M12 22 H32 M12 30 H24" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="31" r="5" fill="currentColor"/>',
+ usu:'<path d="M8 36 V16 L22 6 L36 16 V36Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 24 L20 29 L30 19" fill="none" stroke="currentColor" stroke-width="3"/>',
+ eq:'<path d="M22 6 V38 M12 38 H32 M7 13 H37" stroke="currentColor" stroke-width="2.4" fill="none"/><path d="M7 13 L2 25 H12Z M37 13 L32 25 H42Z" fill="currentColor"/>',
+ rural:'<path d="M4 34 H40 M4 34 L14 14 H30 L40 34 M14 14 L18 34 M30 14 L26 34 M9 24 H35" fill="none" stroke="currentColor" stroke-width="2.2"/>'
+};
+const svcs=[
+ ['mensura','Mensuras y verificaciones','Planos de mensura, estados parcelarios y verificaciones para escriturar, vender, heredar o regularizar.'],
+ ['loteo','Urbanizaciones y replanteos','Loteos, subdivisiones y replanteos en obra, del anteproyecto a la aprobación.'],
+ ['topo','Topografía y curvas de nivel','Relevamientos para obras hídricas, viales, cloacales y ferroviarias, nivelaciones y control de cárcavas.'],
+ ['dron','Topografía aérea y SIG','Ortofotos, nubes de puntos, modelos digitales y capas SIG a partir de vuelos fotogramétricos.'],
+ ['rural','Mensuras rurales y agro','Mensuras de campos, división de potreros y estudios topográficos para agricultura y ganadería.'],
+ ['catastro','Catastro para municipios','Relevamiento catastral y detección de mejoras no declaradas para municipios y comunas.'],
+ ['usu','Regularización dominial','Mensuras sociales, usucapión, declaraciones de mejoras y regularización de barrios.'],
+ ['tasa','Tasaciones','Valuaciones de inmuebles rurales y urbanos, con más de 14 años de experiencia.'],
+ ['eq','Equidad tributaria','Valuación masiva de inmuebles para municipios y comunas, apoyada en ortofotos y catastro actualizado, para que cada contribuyente tribute según el valor real de su propiedad.']
+];
+$('svcs').innerHTML=svcs.map(s=>`<article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('');
+$('cs').innerHTML=svcs.map(s=>`<option>${s[1]}</option>`).join('')+'<option>Otro</option>';
+
+// noticias: [tag, titulo, lugar, fecha, cifra, texto, imagenes[[src,alt]], destacada]
+const news=[
+ ['Escaneo láser','Relevamiento integral de la Plaza Italia, frente a la Legislatura de Santa Fe','Santa Fe capital','','≈ 1,5 ha','Combinamos estación total, escáner láser SLAM y vuelo con drone en un solo sistema para dejar una base precisa del estado actual y proyectar la plaza nueva: 39 millones de puntos, 72 árboles ubicados y medidos, 688 m de cordones y la fachada central a escala, lista para CAD. Con este tipo de relevamiento no se pierde ningún dato: la sobreabundancia de información permite recorrer el lugar en realidad virtual a distancia y controlar la obra desde cualquier parte del mundo.',[['legislatura-nube','Nube de puntos lidar de la Plaza Italia y la Legislatura de Santa Fe'],['legislatura-planta','Planta del piso de la Plaza Italia obtenida del escaneo láser']],1],
+ ['Fotogrametría','Relevamos 3.313 hectáreas en el Dique Paso de Piedras','Bahía Blanca, Buenos Aires','','3.313 ha','Vuelo con drone, ortofoto y topografía aérea de todo el entorno del dique. A partir de la nube de puntos generamos un modelo digital de superficie que muestra el relieve completo del área.',[['dique-ortofoto','Ortofoto del Dique Paso de Piedras'],['dique-mds','Modelo digital de superficie del dique coloreado por altura']],1],
+ ['Catastro','Detectamos 205.000 m² de mejoras en San Justo','San Justo, Santa Fe','','205.000 m²','Volamos 1.500 hectáreas de la ciudad, generamos una ortofoto de 4 cm de píxel y digitalizamos cada construcción. Así se identifican las mejoras no declaradas y se actualiza la base catastral del municipio.',[['barrio-ortofoto','Ortofoto de manzanas de San Justo'],['mejoras-digitalizadas','Construcciones digitalizadas sobre la ortofoto, en rojo las mejoras no declaradas']],0],
+ ['Catastro','Catastro con drone para Villa Constitución','Villa Constitución, Santa Fe','','5.132 ha','Relevamiento fotogramétrico de 5.132 hectáreas para generar el catastro de la municipalidad.',[],0],
+ ['Regularización','Regularización dominial de 500 viviendas','Presidencia Roque Sáenz Peña, Chaco','','500 viviendas','Mensuras y documentación para la regularización dominial de un barrio, con apoyo de ortofotos para trabajar por etapas en zonas de difícil acceso.',[['regularizacion','Ortofoto de un barrio en proceso de regularización']],0],
+ ['Rural','Plano de potreros del Establecimiento San José','Distrito Calchaquí, departamento Vera, Santa Fe','','Plano de potreros','Relevamiento topográfico del establecimiento y plano de división de potreros con sus superficies, para la planificación productiva del campo.',[['plano-establecimiento','Plano de potreros del Establecimiento San José']],0],
+ ['Fotogrametría','Ortofoto de barrios cerrados en Funes','Funes, Santa Fe','','280 ha','Vuelos fotogramétricos y ortofotos actualizadas de dos barrios cerrados, de 140 hectáreas cada uno.',[],0],
+ ['Fotogrametría','Ortofoto de 3.600 hectáreas de Termas de Río Hondo','Termas de Río Hondo, Santiago del Estero','','3.600 ha','Vuelo con drone y ortofoto de toda la ciudad para el municipio, como base para la gestión del territorio.',[],0],
+ ['Topografía','Relevamiento del Puerto de Reconquista','Reconquista, Santa Fe','','72 ha','Vuelo fotogramétrico con ortofoto, modelo digital del terreno y curvas de nivel del área del puerto.',[],0],
+ ['Obra pública','Topografía de 145 km de defensas hídricas','Santa Fe capital','','145 km','Coparticipamos en la topografía de las líneas de defensa contra inundaciones de la ciudad de Santa Fe.',[],0]
+];
+const pic=n=>n[6].length?`<div class="pic${n[6].length>1?' duo':''}">${n[6].map(i=>`<img src="img/${i[0]}.webp" alt="${esc(i[1])}" loading="lazy">`).join('')}</div>`:`<div class="noimg" aria-hidden="true"><b>${esc(n[4])}</b><span>${esc(n[2])}</span></div>`;
+$('news').innerHTML=news.map(n=>`<article class="art${n[7]?' big':''}">${pic(n)}<div class="tx"><div><span class="tag">${n[0]}</span></div><h3>${n[1]}</h3><div class="meta"><span>${n[2]}</span>${n[3]?`<span>${n[3]}</span>`:''}</div>${n[6].length?`<div class="kfig">${n[4]}</div>`:''}<p style="margin:4px 0 0">${n[5]}</p></div></article>`).join('');
+
+const works=[
+ ['1,5 ha','Estación total, escáner láser y drone. Plaza Italia, Legislatura de Santa Fe'],
+ ['5.132 ha','Relevamiento fotogramétrico para catastro. Municipalidad de Villa Constitución, Santa Fe'],
+ ['3.313 ha','Vuelo, ortofoto, MDT y curvas de nivel. Dique Paso de Piedras, Bahía Blanca'],
+ ['3.600 ha','Vuelo y ortofoto de la ciudad de Termas de Río Hondo'],
+ ['72 ha','Vuelo, ortofoto, MDT y curvas de nivel. Puerto de Reconquista'],
+ ['1.500 ha','Topografía para proyecto hídrico y canales derivadores. San Justo, Santa Fe'],
+ ['280 ha','Ortofotos de dos barrios cerrados. Funes, Santa Fe'],
+ ['140 ha','Topografía para proyecto cloacal. Videla, Santa Fe'],
+ ['145 km','Topografía de líneas de defensa hídrica. Ciudad de Santa Fe'],
+ ['25 km','Control de balasto y red de puntos fijos. FFCC General Belgrano'],
+ ['20 km','Vuelo y ortofoto de la Ruta Provincial 13 para la DPV de Santa Fe'],
+ ['7,5 km','Topografía de camino rural para alteo y reacondicionamiento. M. Escalada'],
+ ['500 viviendas','Regularización dominial. Presidencia Roque Sáenz Peña, Chaco'],
+ ['205.000 m²','Vuelo, ortofoto y digitalización de mejoras. San Justo, Santa Fe'],
+ ['RP 61','Mensuras de afectación, tramo Soledad - San Justo']
+];
+$('works').innerHTML=works.map(w=>`<div><b>${w[0]}</b><span>${w[1]}</span></div>`).join('');
+
+const prods=[
+ ['barrio-ortofoto','Ortofoto','Imagen aérea georreferenciada y sin distorsión, de hasta 4 cm de píxel.'],
+ ['nube-puntos','Nube de puntos densa','Millones de puntos 3D que densifican y complementan la topografía tradicional.'],
+ ['dique-mds','Modelo digital de superficie','Relieve completo del terreno para proyectar obras y calcular volúmenes.'],
+ ['mejoras-digitalizadas','Digitalización de mejoras','Construcciones dibujadas sobre la ortofoto para catastro y regularización.'],
+ ['mejoras-plano','Mensuras sociales por etapas','Apoyo aéreo para barrios y zonas de difícil acceso.'],
+ ['plano-establecimiento','Curvas de nivel y potreros','Estudios topográficos y de suelos aplicados al agro y la ganadería.']
+];
+$('prods').innerHTML=prods.map(p=>`<figure><img src="img/${p[0]}.webp" alt="${esc(p[1])}" loading="lazy"><figcaption><b>${p[1]}</b>${p[2]}</figcaption></figure>`).join('');
+
+$('equipo').innerHTML=['Drone de ala fija Wingtra One Gen II','Drone DJI Phantom 4 Pro','Estación total Leica TS06','GNSS Kolida UFO K5','GNSS Spectra Precision SP60','Niveles ópticos Wild y Leica'].map(e=>`<li>${e}</li>`).join('');
+$('steps').innerHTML=['Nos contás qué necesitás y revisamos antecedentes','Te pasamos alcance, plazos y presupuesto','Medimos en campo con GNSS, estación total o drone','Elaboramos planos y los presentamos ante catastro','Te entregamos planos, informes y archivos digitales'].map((s,i)=>`<li><b>${i+1}.</b> ${s}</li>`).join('');
+
+$('igg').innerHTML=['dique-ortofoto','nube-puntos','regularizacion','dique-mds','mejoras-digitalizadas','barrio-ortofoto'].map(n=>`<a href="https://www.instagram.com/geoide.agrimensura/" aria-label="Ver en Instagram"><img src="img/${n}.webp" alt="" loading="lazy"></a>`).join('');
+
+const faq=[
+ ['¿Qué es una mensura y cuándo la necesito?','Es la medición y determinación legal de los límites de un inmueble. Se necesita para escriturar, subdividir, unificar, regularizar una posesión o verificar que lo construido coincide con el título.'],
+ ['¿Qué es el estado parcelario?','Es la verificación de que el inmueble coincide con su plano y su título. En Santa Fe suele pedirse para transferir o escriturar una propiedad.'],
+ ['¿Cuánto tarda un plano de mensura?','Depende del tipo de trabajo y de los tiempos de aprobación de catastro. En la consulta te damos un plazo estimado para tu caso.'],
+ ['¿Trabajan fuera de Santa Fe?','Sí. Tenemos matrícula en Santa Fe y Chaco, y realizamos relevamientos y vuelos con drone en todo el país, como en Bahía Blanca o Termas de Río Hondo.'],
+ ['¿Qué ventajas tiene relevar con drone?','Cubre miles de hectáreas en poco tiempo y entrega ortofotos, nubes de puntos y modelos del terreno que sirven para proyectar obras, calcular volúmenes, actualizar catastros y controlar avances.'],
+ ['¿PyP Agrimensura y Geoide son la misma empresa?','Sí. Geoide es la evolución de PyP Agrimensura: mantenemos toda nuestra trayectoria y le sumamos experiencia, nuevos profesionales al equipo y más tecnología, como la fotogrametría con drone y los sistemas de información geográfica.']
+];
+$('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+const show=(el,html)=>{el.innerHTML=html;el.classList.add('on')};
+const valid=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+$('nf').addEventListener('submit',e=>{
+ e.preventDefault();const m=$('nmail').value.trim();
+ if(!valid(m)){show($('nok'),'Revisá el correo, parece incompleto.');return}
+ show($('nok'),'Gracias, '+esc(m)+'. Versión de muestra: en la web publicada este alta se guarda en la lista de correo.');
+});
+$('cf').addEventListener('submit',e=>{
+ e.preventDefault();
+ const g=id=>$(id).value.trim();
+ if(!g('cn')||(!g('ct')&&!g('ce'))){show($('cok'),'Dejanos tu nombre y al menos un teléfono o correo.');return}
+ const txt=`Hola Geoide, soy ${g('cn')}. Consulta por: ${g('cs')}${g('cl')?' en '+g('cl'):''}. ${g('cm')} ${g('ct')?'Tel: '+g('ct'):''} ${g('ce')?'Correo: '+g('ce'):''}`.trim();
+ show($('cok'),`Listo, ${esc(g('cn'))}. Para enviarla ahora, <a href="https://wa.me/5493498619132?text=${encodeURIComponent(txt)}">abrí la consulta en WhatsApp</a>. Versión de muestra: en la web publicada el formulario llega directo al correo.`);
+});
+}
+</script>
+</body>
+</html>
